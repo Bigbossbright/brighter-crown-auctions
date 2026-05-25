@@ -1,0 +1,123 @@
+export default function Home() {
+
+  return (
+
+    <main className="min-h-screen bg-gray-100">
+
+      {/* NAVBAR */}
+
+      <nav className="bg-blue-950 text-white p-5 flex justify-between items-center">
+
+        <h1 className="text-3xl font-bold">
+          Brighter Crown Auctions
+        </h1>
+
+        <div className="flex gap-6">
+          <a href="#">Home</a>
+          <a href="#">Cars</a>
+          <a href="#">Electronics</a>
+          <a href="#">Login</a>
+        </div>
+
+      </nav>
+
+      {/* HERO SECTION */}
+
+      <section className="text-center py-20">
+
+        <h2 className="text-6xl font-bold text-gray-900">
+          Bid. Win. Own.
+        </h2>
+
+        <p className="text-2xl text-gray-600 mt-6">
+          Rwanda’s modern online auction platform
+        </p>
+
+      </section>
+
+      {/* AUCTION CARD */}
+
+      <section className="grid md:grid-cols-3 gap-10 p-10">
+
+        <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
+
+          <img
+            src="https://images.unsplash.com/photo-1503376780353-7e6692767b70"
+            className="w-full h-64 object-cover"
+          />
+
+          <div className="p-5">
+
+            <h3 className="text-2xl font-bold">
+              Toyota Hilux 2018
+            </h3>
+
+            <p className="mt-3 text-gray-600">
+              Current Bid: RWF 6,200,000
+            </p>
+
+            <button className="bg-red-600 text-white px-5 py-3 rounded-xl mt-5 w-full">
+              Place Bid
+            </button>
+
+          </div>
+
+        </div>
+
+        <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
+
+          <img
+            src="https://images.unsplash.com/photo-1517336714739-489689fd1ca8"
+            className="w-full h-64 object-cover"
+          />
+
+          <div className="p-5">
+
+            <h3 className="text-2xl font-bold">
+              MacBook Pro
+            </h3>
+
+            <p className="mt-3 text-gray-600">
+              Current Bid: RWF 1,400,000
+            </p>
+
+            <button className="bg-red-600 text-white px-5 py-3 rounded-xl mt-5 w-full">
+              Place Bid
+            </button>
+
+          </div>
+
+        </div>
+
+        <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
+
+          <img
+            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+            className="w-full h-64 object-cover"
+          />
+
+          <div className="p-5">
+
+            <h3 className="text-2xl font-bold">
+              Nike Air Jordan
+            </h3>
+
+            <p className="mt-3 text-gray-600">
+              Current Bid: RWF 220,000
+            </p>
+
+            <button className="bg-red-600 text-white px-5 py-3 rounded-xl mt-5 w-full">
+              Place Bid
+            </button>
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+  )
+
+}

@@ -1,0 +1,50 @@
+[id]export default function AuctionDetails() {
+
+  return (
+
+    <main className="min-h-screen bg-gray-100 p-10">
+
+      <div className="max-w-6xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden grid md:grid-cols-2">
+
+        <img
+          src="https://images.unsplash.com/photo-1503376780353-7e6692767b70"
+          className="w-full h-full object-cover"
+        />
+
+        <div className="p-10">
+
+          <h1 className="text-5xl font-bold">
+            Toyota Hilux 2018
+          </h1>
+
+          <p className="text-gray-500 mt-5 text-xl">
+            Kigali, Rwanda
+          </p>
+
+          <p className="mt-8 text-3xl font-bold text-red-600">
+            Current Bid: RWF 6,200,000
+          </p>
+
+          <p className="mt-4 text-lg text-gray-600">
+            Auction Ends In: 2h 14m
+          </p>
+
+          <input
+            type="number"
+            placeholder="Enter your bid"
+            className="border w-full p-4 rounded-xl mt-10"
+          />
+
+          <button className="bg-blue-950 text-white w-full py-5 rounded-2xl mt-5 text-xl">
+            Submit Bid
+          </button>
+
+        </div>
+
+      </div>
+
+    </main>
+
+  )
+
+}
